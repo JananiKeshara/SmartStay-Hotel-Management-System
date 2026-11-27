@@ -2,7 +2,7 @@
 # SmartStay Hotel Booking System
 
 Module CI6115 Programming III - Patterns and Algorithms
-Student ID: 2703095
+
 
 ## Requirements
 - Java 17 or later (JDK)
