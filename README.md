@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SmartStay Hotel Booking System
 
 Module CI6115 Programming III - Patterns and Algorithms
@@ -30,3 +31,7 @@ The program must be started from the project root folder, because the
 - Class names start with _2703095_ because a Java identifier cannot begin
   with a digit. The class diagram in the report shows the plain student ID.
 - No external libraries are used.
+=======
+# SmartStay-Hotel-Management-System
+A Hotel Management System which was build in Java with core OOP cocepts, data structures, algorithms, patterns and Swing as GUI. 
+>>>>>>> 03b8de6444b7c95ed910355b913e1e9ee285f1c9
